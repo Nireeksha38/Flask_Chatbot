@@ -1,0 +1,152 @@
+/* style.css */
+
+/* General body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Chat container */
+.chat-container {
+    width: 420px;
+    max-width: 90%;
+    background-color: #ffffff;
+    padding: 25px 20px 20px 20px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Title */
+.chat-container h2 {
+    text-align: center;
+    color: #00695c;
+    margin-bottom: 15px;
+}
+
+/* Language label */
+.lang-label {
+    font-weight: bold;
+    color: #004d40;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* Language selector */
+#langSelect {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #b2dfdb;
+    margin-bottom: 15px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Chat box */
+#chatBox {
+    flex: 1;
+    height: 320px;
+    overflow-y: auto;
+    border: 1px solid #b2dfdb;
+    border-radius: 12px;
+    padding: 15px;
+    background-color: #f1f8e9;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* User messages */
+.user {
+    align-self: flex-end;
+    background-color: #0288d1;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 20px 20px 0 20px;
+    max-width: 80%;
+    word-wrap: break-word;
+    font-weight: 500;
+}
+
+/* Bot messages */
+.bot {
+    align-self: flex-start;
+    background-color: #c8e6c9;
+    color: #2e7d32;
+    padding: 10px 15px;
+    border-radius: 20px 20px 20px 0;
+    max-width: 80%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    word-wrap: break-word;
+    font-weight: 500;
+}
+
+/* Input area */
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+/* Text input */
+#userInput {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #b2dfdb;
+    font-size: 16px;
+}
+
+/* Buttons */
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+/* Send button */
+#sendBtn {
+    background-color: #00796b;
+    color: white;
+}
+
+#sendBtn:hover {
+    background-color: #004d40;
+}
+
+/* Microphone button */
+#micBtn {
+    background-color: white;
+    border: 1px solid #00796b;
+    color: #00796b;
+}
+
+#micBtn:hover {
+    background-color: #b2dfdb;
+}
+
+/* Speaker button in bot messages */
+.speaker-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    color: #00796b;
+    transition: 0.3s ease;
+}
+
+.speaker-btn:hover {
+    color: #004d40;
+}

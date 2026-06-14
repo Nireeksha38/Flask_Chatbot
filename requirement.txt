@@ -1,0 +1,4 @@
+Flask>=2.3.3
+googletrans==4.0.0-rc1
+gtts==2.3.2
+
